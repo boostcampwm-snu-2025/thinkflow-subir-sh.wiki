@@ -1,1 +1,2 @@
-Welcome to the thinkflow-subir-sh wiki!
+1주차 작성: 기획서, 주차별 진척
+2주차 작성: 기능 및 유저 스토리, 주차별 진척도
